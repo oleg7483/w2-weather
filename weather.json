@@ -1,0 +1,40 @@
+{
+ "coord": {
+  "lon": 36.6817,
+  "lat": 49.8358
+ },
+ "weather": [
+  {
+   "id": 803,
+   "main": "Clouds",
+   "description": "облачно",
+   "icon": "04d"
+  }
+ ],
+ "base": "stations",
+ "main": {
+  "temp": -11.5,
+  "feels_like": -11.5,
+  "temp_min": -15.9,
+  "temp_max": -7.1,
+  "pressure": 1014,
+  "humidity": 90
+ },
+ "visibility": 10000,
+ "wind": {
+  "speed": 1.9,
+  "deg": 246.2,
+  "gust": null
+ },
+ "clouds": {
+  "all": 97
+ },
+ "dt": 1796670271,
+ "sys": {
+  "country": "UA"
+ },
+ "timezone": 7200,
+ "id": 710374,
+ "name": "Чугуев",
+ "cod": 200
+}
