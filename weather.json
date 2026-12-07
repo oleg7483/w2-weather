@@ -23,13 +23,12 @@
  "visibility": 10000,
  "wind": {
   "speed": 1.9,
-  "deg": 246.2,
-  "gust": null
+  "deg": 246.2
  },
  "clouds": {
   "all": 97
  },
- "dt": 1796670271,
+ "dt": 1796671382,
  "sys": {
   "country": "UA"
  },
