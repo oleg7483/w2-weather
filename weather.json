@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 600,
-   "main": "Snow",
-   "description": "небольшой снег",
-   "icon": "13"
+   "id": 804,
+   "main": "Clouds",
+   "description": "пасмурно",
+   "icon": "04"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -1.4,
-  "feels_like": -1.4,
+  "temp": -1.5,
+  "feels_like": -1.5,
   "temp_min": -5.4,
   "temp_max": -0.7,
   "pressure": 982,
@@ -24,14 +24,14 @@
  },
  "visibility": 10000,
  "wind": {
-  "speed": 1,
+  "speed": 0,
   "deg": 0,
-  "gust": 4
+  "gust": 2
  },
  "clouds": {
-  "all": 100
+  "all": 96
  },
- "dt": 1796825704,
+ "dt": 1796826602,
  "sys": {
   "country": "UA",
   "sunrise": 1796793420,
