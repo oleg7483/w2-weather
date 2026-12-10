@@ -5,20 +5,20 @@
  },
  "weather": [
   {
-   "id": 600,
-   "main": "Snow",
-   "description": "небольшой снег",
+   "id": 511,
+   "main": "Rain",
+   "description": "ледяная морось",
    "icon": "13"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -5.2,
-  "feels_like": -5.2,
+  "temp": -4.7,
+  "feels_like": -4.7,
   "temp_min": -5.4,
   "temp_max": -2.2,
-  "pressure": 991,
-  "humidity": 93,
+  "pressure": 992,
+  "humidity": 92,
   "sea_level": 988,
   "grnd_level": 988
  },
@@ -29,9 +29,9 @@
   "gust": 7
  },
  "clouds": {
-  "all": 99
+  "all": 96
  },
- "dt": 1796932803,
+ "dt": 1796929200,
  "sys": {
   "country": "UA",
   "sunrise": 1796879880,
