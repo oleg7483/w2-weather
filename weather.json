@@ -5,10 +5,10 @@
  },
  "weather": [
   {
-   "id": 511,
-   "main": "Rain",
-   "description": "ледяная морось",
-   "icon": "13"
+   "id": 801,
+   "main": "Clouds",
+   "description": "малооблачно",
+   "icon": "02n"
   }
  ],
  "base": "stations",
@@ -24,14 +24,14 @@
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3,
+  "speed": 1,
   "deg": 0,
-  "gust": 7
+  "gust": 5
  },
  "clouds": {
-  "all": 96
+  "all": 84
  },
- "dt": 1796933703,
+ "dt": 1796934603,
  "sys": {
   "country": "UA",
   "sunrise": 1796879880,
