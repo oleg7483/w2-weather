@@ -15,10 +15,10 @@
  "main": {
   "temp": -3.8,
   "feels_like": -3.8,
-  "temp_min": -5.2,
+  "temp_min": -5.4,
   "temp_max": -2.2,
-  "pressure": 990,
-  "humidity": 89,
+  "pressure": 991,
+  "humidity": 93,
   "sea_level": 988,
   "grnd_level": 988
  },
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 100
  },
- "dt": 1796922005,
+ "dt": 1796918400,
  "sys": {
   "country": "UA",
   "sunrise": 1796879880,
