@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 801,
+   "id": 804,
    "main": "Clouds",
-   "description": "малооблачно",
-   "icon": "02n"
+   "description": "пасмурно",
+   "icon": "04"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -7.3,
-  "feels_like": -7.3,
+  "temp": -7.4,
+  "feels_like": -7.4,
   "temp_min": -9.1,
   "temp_max": -4.1,
   "pressure": 995,
@@ -29,9 +29,9 @@
   "gust": 2
  },
  "clouds": {
-  "all": 88
+  "all": 100
  },
- "dt": 1796955302,
+ "dt": 1796956204,
  "sys": {
   "country": "UA",
   "sunrise": 1796966340,
