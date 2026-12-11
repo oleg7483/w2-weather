@@ -1746,13 +1746,13 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1796998504,
-  "temp": -7.2,
-  "feels_like": -7.2,
-  "pressure": 997,
+  "dt": 1796999403,
+  "temp": -7.3,
+  "feels_like": -7.3,
+  "pressure": 998,
   "humidity": 94,
   "dew_point": -7.4,
-  "clouds": 80,
+  "clouds": 64,
   "visibility": 10000,
   "wind_speed": 3,
   "wind_deg": 0,
@@ -1764,7 +1764,7 @@
     "id": 801,
     "main": "Clouds",
     "description": "малооблачно",
-    "icon": "02d"
+    "icon": "02n"
    }
   ]
  },

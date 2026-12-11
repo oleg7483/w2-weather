@@ -8,13 +8,13 @@
    "id": 801,
    "main": "Clouds",
    "description": "малооблачно",
-   "icon": "02d"
+   "icon": "02n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -7.2,
-  "feels_like": -7.2,
+  "temp": -7.3,
+  "feels_like": -7.3,
   "temp_min": -9.5,
   "temp_max": -5.0,
   "pressure": 997,
@@ -26,12 +26,12 @@
  "wind": {
   "speed": 3,
   "deg": 0,
-  "gust": 5
+  "gust": 6
  },
  "clouds": {
-  "all": 80
+  "all": 64
  },
- "dt": 1796998504,
+ "dt": 1796999403,
  "sys": {
   "country": "UA",
   "sunrise": 1796966340,
