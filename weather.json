@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 600,
-   "main": "Snow",
-   "description": "небольшой снег",
-   "icon": "13"
+   "id": 500,
+   "main": "Rain",
+   "description": "небольшой дождь",
+   "icon": "10"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -4.3,
-  "feels_like": -4.3,
+  "temp": -4.2,
+  "feels_like": -4.2,
   "temp_min": -5.7,
   "temp_max": 2.2,
   "pressure": 996,
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 100
  },
- "dt": 1797041702,
+ "dt": 1797042603,
  "sys": {
   "country": "UA",
   "sunrise": 1797052800,
