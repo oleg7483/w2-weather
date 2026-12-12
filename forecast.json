@@ -1752,9 +1752,9 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1797037200,
-  "temp": -4.7,
-  "feels_like": -4.7,
+  "dt": 1797041702,
+  "temp": -4.3,
+  "feels_like": -4.3,
   "pressure": 996,
   "humidity": 92,
   "dew_point": -6.3,
