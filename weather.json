@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 500,
-   "main": "Rain",
-   "description": "небольшой дождь",
-   "icon": "10"
+   "id": 804,
+   "main": "Clouds",
+   "description": "пасмурно",
+   "icon": "04"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -3.0,
-  "feels_like": -3.0,
+  "temp": -2.2,
+  "feels_like": -2.2,
   "temp_min": -5.7,
   "temp_max": 2.1,
   "pressure": 996,
@@ -24,14 +24,14 @@
  },
  "visibility": 10000,
  "wind": {
-  "speed": 5,
+  "speed": 6,
   "deg": 0,
-  "gust": 9
+  "gust": 10
  },
  "clouds": {
   "all": 100
  },
- "dt": 1797052502,
+ "dt": 1797053402,
  "sys": {
   "country": "UA",
   "sunrise": 1797052800,
