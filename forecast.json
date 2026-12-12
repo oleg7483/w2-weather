@@ -1731,24 +1731,24 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1797117303,
-  "temp": 0.3,
-  "feels_like": 0.3,
+  "dt": 1797118202,
+  "temp": 0.4,
+  "feels_like": 0.4,
   "pressure": 991,
   "humidity": 99,
   "dew_point": 1.2,
   "clouds": 100,
   "visibility": 10000,
-  "wind_speed": 3,
+  "wind_speed": 1,
   "wind_deg": 0,
   "wind_gust": 9,
   "sunrise": 1797139260,
   "sunset": 1797168720,
   "weather": [
    {
-    "id": 511,
-    "main": "Rain",
-    "description": "сильный ледяной дождь",
+    "id": 601,
+    "main": "Snow",
+    "description": "снег",
     "icon": "13"
    }
   ]
