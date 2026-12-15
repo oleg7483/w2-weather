@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 804,
-   "main": "Clouds",
-   "description": "пасмурно",
-   "icon": "04"
+   "id": 600,
+   "main": "Snow",
+   "description": "снег",
+   "icon": "13"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -4.2,
-  "feels_like": -4.2,
+  "temp": -3.2,
+  "feels_like": -3.2,
   "temp_min": -10.1,
   "temp_max": 0.6,
   "pressure": 1006,
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 97
  },
- "dt": 1797339600,
+ "dt": 1797337803,
  "sys": {
   "country": "UA",
   "sunrise": 1797312180,
