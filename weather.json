@@ -5,10 +5,10 @@
  },
  "weather": [
   {
-   "id": 801,
-   "main": "Clouds",
-   "description": "малооблачно",
-   "icon": "02n"
+   "id": 800,
+   "main": "Clear",
+   "description": "преимущественно ясно",
+   "icon": "01n"
   }
  ],
  "base": "stations",
@@ -29,9 +29,9 @@
   "gust": 5
  },
  "clouds": {
-  "all": 54
+  "all": 38
  },
- "dt": 1797365702,
+ "dt": 1797366603,
  "sys": {
   "country": "UA",
   "sunrise": 1797312180,
