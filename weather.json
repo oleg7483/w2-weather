@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 741,
-   "main": "Fog",
-   "description": "изморозь, туман",
-   "icon": "50"
+   "id": 804,
+   "main": "Clouds",
+   "description": "пасмурно",
+   "icon": "04"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 0.5,
-  "feels_like": 0.5,
+  "temp": 0.4,
+  "feels_like": 0.4,
   "temp_min": -7.9,
   "temp_max": 0.5,
   "pressure": 1001,
@@ -24,14 +24,14 @@
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3,
+  "speed": 2,
   "deg": 0,
-  "gust": 6
+  "gust": 5
  },
  "clouds": {
   "all": 100
  },
- "dt": 1797296400,
+ "dt": 1797301803,
  "sys": {
   "country": "UA",
   "sunrise": 1797312180,
