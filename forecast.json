@@ -1523,7 +1523,7 @@
    "humidity": 94,
    "dew_point": -5.1,
    "wind_speed": 2,
-   "wind_deg": 288,
+   "wind_deg": 289,
    "wind_gust": 5,
    "clouds": 100,
    "pop": 0.93,
@@ -1692,9 +1692,9 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1797297302,
-  "temp": 0.5,
-  "feels_like": 0.5,
+  "dt": 1797296400,
+  "temp": 0.6,
+  "feels_like": 0.6,
   "pressure": 1001,
   "humidity": 98,
   "dew_point": 0.2,
@@ -2597,7 +2597,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-15T01:06:09+00:00",
+  "generated_at": "2026-12-15T01:16:09+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
