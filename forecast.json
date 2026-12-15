@@ -46,16 +46,16 @@
   {
    "dt": 1797296400,
    "main": {
-    "temp": 0.5,
-    "feels_like": 0.5,
-    "temp_min": 0.5,
-    "temp_max": 0.5,
+    "temp": 0.6,
+    "feels_like": 0.6,
+    "temp_min": 0.6,
+    "temp_max": 0.6,
     "pressure": 1001,
     "sea_level": 1001,
     "grnd_level": 1001,
     "humidity": 98,
     "temp_kf": 0,
-    "dew_point": 0.1
+    "dew_point": 0.2
    },
    "weather": [
     {
@@ -1526,7 +1526,7 @@
    "humidity": 94,
    "dew_point": -4.9,
    "wind_speed": 2,
-   "wind_deg": 289,
+   "wind_deg": 290,
    "wind_gust": 5,
    "clouds": 100,
    "pop": 0.93,
@@ -1695,17 +1695,17 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1797301803,
-  "temp": 0.4,
-  "feels_like": 0.4,
+  "dt": 1797307200,
+  "temp": 0.2,
+  "feels_like": 0.2,
   "pressure": 1002,
   "humidity": 98,
-  "dew_point": 0.1,
+  "dew_point": -0.2,
   "clouds": 100,
   "visibility": 10000,
   "wind_speed": 2,
   "wind_deg": 0,
-  "wind_gust": 6,
+  "wind_gust": 5,
   "sunrise": 1797312180,
   "sunset": 1797341520,
   "weather": [
@@ -1742,11 +1742,11 @@
   },
   {
    "dt": 1797296400,
-   "temp": 0.5,
-   "feels_like": 0.5,
+   "temp": 0.6,
+   "feels_like": 0.6,
    "pressure": 1001,
    "humidity": 98,
-   "dew_point": 0.1,
+   "dew_point": 0.2,
    "clouds": 100,
    "visibility": 40,
    "wind_speed": 3,
@@ -2600,7 +2600,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-15T02:26:09+00:00",
+  "generated_at": "2026-12-15T02:36:09+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
