@@ -13,8 +13,8 @@
  ],
  "base": "stations",
  "main": {
-  "temp": -5.7,
-  "feels_like": -5.7,
+  "temp": -5.8,
+  "feels_like": -5.8,
   "temp_min": -9.8,
   "temp_max": 0.6,
   "pressure": 1008,
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 74
  },
- "dt": 1797350400,
+ "dt": 1797354902,
  "sys": {
   "country": "UA",
   "sunrise": 1797312180,
