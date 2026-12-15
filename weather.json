@@ -7,14 +7,14 @@
   {
    "id": 800,
    "main": "Clear",
-   "description": "преимущественно ясно",
+   "description": "ясно",
    "icon": "01n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -7.2,
-  "feels_like": -7.2,
+  "temp": -7.7,
+  "feels_like": -7.7,
   "temp_min": -11.4,
   "temp_max": -5.9,
   "pressure": 1009,
@@ -29,9 +29,9 @@
   "gust": 5
  },
  "clouds": {
-  "all": 40
+  "all": 24
  },
- "dt": 1797375603,
+ "dt": 1797372000,
  "sys": {
   "country": "UA",
   "sunrise": 1797398640,
