@@ -1689,9 +1689,9 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1797423302,
-  "temp": -5.8,
-  "feels_like": -5.8,
+  "dt": 1797426000,
+  "temp": -7.4,
+  "feels_like": -7.4,
   "pressure": 1010,
   "humidity": 91,
   "dew_point": -9.2,
@@ -4354,7 +4354,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-16T12:14:53+00:00",
+  "generated_at": "2026-12-16T12:15:10+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
