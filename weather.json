@@ -5,10 +5,10 @@
  },
  "weather": [
   {
-   "id": 804,
+   "id": 801,
    "main": "Clouds",
-   "description": "пасмурно",
-   "icon": "04"
+   "description": "малооблачно",
+   "icon": "02n"
   }
  ],
  "base": "stations",
@@ -29,7 +29,7 @@
   "gust": 6
  },
  "clouds": {
-  "all": 90
+  "all": 89
  },
  "dt": 1797548406,
  "sys": {
