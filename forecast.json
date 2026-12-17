@@ -1934,14 +1934,14 @@
   },
   {
    "dt": 1797494400,
-   "temp": -8.2,
-   "feels_like": -8.2,
+   "temp": -8.4,
+   "feels_like": -8.4,
    "pressure": 1013,
    "humidity": 92,
-   "dew_point": -9.8,
+   "dew_point": -10.0,
    "clouds": 86,
    "visibility": 19740,
-   "wind_speed": 3,
+   "wind_speed": 2,
    "wind_deg": 0,
    "wind_gust": 4,
    "pop": 0.0,
@@ -4354,7 +4354,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-17T08:10:10+00:00",
+  "generated_at": "2026-12-17T09:10:08+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
@@ -4393,7 +4393,6 @@
      29
     ],
     "nast_hours": [
-     10,
      11,
      12,
      13,
