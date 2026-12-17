@@ -15,12 +15,12 @@
  "main": {
   "temp": -10.8,
   "feels_like": -10.8,
-  "temp_min": -14.2,
-  "temp_max": -7.4,
+  "temp_min": -12.2,
+  "temp_max": -6.7,
   "pressure": 1012,
-  "humidity": 100,
-  "sea_level": 1013,
-  "grnd_level": 1013
+  "humidity": 98,
+  "sea_level": 1012,
+  "grnd_level": 1012
  },
  "visibility": 10000,
  "wind": {
@@ -29,7 +29,7 @@
   "gust": 1
  },
  "clouds": {
-  "all": 85
+  "all": 67
  },
  "dt": 1797465605,
  "sys": {
