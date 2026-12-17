@@ -16,7 +16,7 @@
   "temp": -12.1,
   "feels_like": -12.1,
   "temp_min": -12.2,
-  "temp_max": -6.7,
+  "temp_max": -6.4,
   "pressure": 1012,
   "humidity": 96,
   "sea_level": 1012,
@@ -26,10 +26,10 @@
  "wind": {
   "speed": 1,
   "deg": 0,
-  "gust": 1
+  "gust": 2
  },
  "clouds": {
-  "all": 60
+  "all": 82
  },
  "dt": 1797480006,
  "sys": {
