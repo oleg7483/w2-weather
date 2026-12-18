@@ -17,8 +17,8 @@
   "feels_like": -7.1,
   "temp_min": -8.9,
   "temp_max": 0.2,
-  "pressure": 1013,
-  "humidity": 89,
+  "pressure": 1012,
+  "humidity": 90,
   "sea_level": 1012,
   "grnd_level": 1012
  },
@@ -29,7 +29,7 @@
   "gust": 6
  },
  "clouds": {
-  "all": 94
+  "all": 99
  },
  "dt": 1797552006,
  "sys": {
