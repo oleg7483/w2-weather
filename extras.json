@@ -1,12 +1,9 @@
 {
- "generated_at": "2026-12-18T09:10:08+00:00",
+ "generated_at": "2026-12-18T10:10:08+00:00",
  "days": [
   {
    "date": "2026-12-18",
    "sources": 5,
-   "ice_hours": [
-    11
-   ],
    "gololeditsa_hours": [
     0,
     1,
@@ -115,9 +112,6 @@
   {
    "date": "2026-12-20",
    "sources": 5,
-   "fog_hours": [
-    12
-   ],
    "gololeditsa_hours": [
     0,
     1,
@@ -199,8 +193,8 @@
   {
    "date": "2026-12-22",
    "sources": 3,
-   "tmin": 1.1,
-   "tmax": 2.2,
+   "tmin": 1.4,
+   "tmax": 2.8,
    "spread": [
     1.2,
     3.3
