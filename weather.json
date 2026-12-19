@@ -26,12 +26,12 @@
  "wind": {
   "speed": 3,
   "deg": 0,
-  "gust": 7
+  "gust": 6
  },
  "clouds": {
   "all": 88
  },
- "dt": 1797678901,
+ "dt": 1797679805,
  "sys": {
   "country": "UA",
   "sunrise": 1797657960,
