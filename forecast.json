@@ -1292,7 +1292,7 @@
     "gust": 8
    },
    "visibility": 24140,
-   "pop": 0.0,
+   "pop": 0.01,
    "sys": {
     "pod": "d"
    },
@@ -1329,7 +1329,7 @@
     "gust": 9
    },
    "visibility": 24140,
-   "pop": 0.0,
+   "pop": 0.01,
    "sys": {
     "pod": "d"
    },
@@ -1366,7 +1366,7 @@
     "gust": 9
    },
    "visibility": 24140,
-   "pop": 0.0,
+   "pop": 0.04,
    "sys": {
     "pod": "d"
    },
@@ -1403,7 +1403,7 @@
     "gust": 8
    },
    "visibility": 24140,
-   "pop": 0.02,
+   "pop": 0.09,
    "sys": {
     "pod": "d"
    },
@@ -3968,7 +3968,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.0,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -3990,7 +3990,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.0,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -4012,7 +4012,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.0,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -4034,7 +4034,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.0,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -4100,7 +4100,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.0,
+   "pop": 0.04,
    "weather": [
     {
      "id": 804,
@@ -4122,7 +4122,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.0,
+   "pop": 0.07,
    "weather": [
     {
      "id": 804,
@@ -4144,7 +4144,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.0,
+   "pop": 0.08,
    "weather": [
     {
      "id": 804,
@@ -4166,7 +4166,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.02,
+   "pop": 0.09,
    "weather": [
     {
      "id": 804,
@@ -4188,7 +4188,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.04,
+   "pop": 0.09,
    "weather": [
     {
      "id": 804,
@@ -4354,7 +4354,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-19T09:10:11+00:00",
+  "generated_at": "2026-12-19T10:10:08+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
