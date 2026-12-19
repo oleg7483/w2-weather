@@ -1440,7 +1440,7 @@
     "gust": 8
    },
    "visibility": 24140,
-   "pop": 0.01,
+   "pop": 0.04,
    "sys": {
     "pod": "n"
    },
@@ -1477,7 +1477,7 @@
     "gust": 7
    },
    "visibility": 24140,
-   "pop": 0.0,
+   "pop": 0.01,
    "sys": {
     "pod": "n"
    },
@@ -1523,7 +1523,7 @@
    "wind_deg": 174,
    "wind_gust": 6,
    "clouds": 100,
-   "pop": 0.12,
+   "pop": 0.13,
    "rain": 0,
    "snow": 0,
    "weather": [
@@ -1671,7 +1671,7 @@
    "wind_deg": 128,
    "wind_gust": 8,
    "clouds": 100,
-   "pop": 0.02,
+   "pop": 0.04,
    "rain": 0,
    "snow": 0,
    "weather": [
@@ -3924,7 +3924,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.01,
+   "pop": 0.0,
    "weather": [
     {
      "id": 804,
@@ -4188,7 +4188,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.02,
+   "pop": 0.03,
    "weather": [
     {
      "id": 804,
@@ -4210,7 +4210,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.02,
+   "pop": 0.04,
    "weather": [
     {
      "id": 804,
@@ -4232,7 +4232,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.01,
+   "pop": 0.04,
    "weather": [
     {
      "id": 804,
@@ -4254,7 +4254,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.01,
+   "pop": 0.03,
    "weather": [
     {
      "id": 804,
@@ -4276,7 +4276,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.0,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -4298,7 +4298,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 7,
-   "pop": 0.0,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -4342,7 +4342,7 @@
    "wind_speed": 2,
    "wind_deg": 0,
    "wind_gust": 7,
-   "pop": 0.02,
+   "pop": 0.0,
    "weather": [
     {
      "id": 804,
@@ -4354,7 +4354,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-19T14:10:08+00:00",
+  "generated_at": "2026-12-19T15:10:10+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
