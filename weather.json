@@ -15,10 +15,10 @@
  "main": {
   "temp": 0.2,
   "feels_like": 0.2,
-  "temp_min": -0.7,
+  "temp_min": -1.8,
   "temp_max": 1.4,
   "pressure": 1006,
-  "humidity": 94,
+  "humidity": 96,
   "sea_level": 1008,
   "grnd_level": 1008
  },
@@ -26,10 +26,10 @@
  "wind": {
   "speed": 4,
   "deg": 0,
-  "gust": 7
+  "gust": 6
  },
  "clouds": {
-  "all": 96
+  "all": 92
  },
  "dt": 1797696007,
  "sys": {
