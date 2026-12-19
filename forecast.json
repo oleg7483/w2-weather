@@ -1934,11 +1934,11 @@
   },
   {
    "dt": 1797667200,
-   "temp": 0.9,
-   "feels_like": 0.9,
+   "temp": 0.8,
+   "feels_like": 0.8,
    "pressure": 1009,
    "humidity": 95,
-   "dew_point": -0.1,
+   "dew_point": -0.2,
    "clouds": 94,
    "visibility": 24140,
    "wind_speed": 3,
@@ -4354,7 +4354,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-19T08:10:09+00:00",
+  "generated_at": "2026-12-19T09:10:11+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
