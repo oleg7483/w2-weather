@@ -15,10 +15,10 @@
  "main": {
   "temp": -0.7,
   "feels_like": -0.7,
-  "temp_min": -1.8,
+  "temp_min": -1.4,
   "temp_max": 1.4,
   "pressure": 1006,
-  "humidity": 96,
+  "humidity": 94,
   "sea_level": 1008,
   "grnd_level": 1008
  },
