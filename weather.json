@@ -5,10 +5,10 @@
  },
  "weather": [
   {
-   "id": 300,
-   "main": "Drizzle",
-   "description": "слабая морось",
-   "icon": "09"
+   "id": 741,
+   "main": "Fog",
+   "description": "изморозь, туман",
+   "icon": "50"
   }
  ],
  "base": "stations",
@@ -19,8 +19,8 @@
   "temp_max": 1.5,
   "pressure": 1002,
   "humidity": 96,
-  "sea_level": 1003,
-  "grnd_level": 1003
+  "sea_level": 1004,
+  "grnd_level": 1004
  },
  "visibility": 10000,
  "wind": {
