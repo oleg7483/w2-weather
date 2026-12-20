@@ -1695,12 +1695,12 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1797804020,
+  "dt": 1797804901,
   "temp": 1.0,
   "feels_like": 1.0,
   "dew_point": -11.6,
   "visibility": 10000,
-  "wind_speed": 2,
+  "wind_speed": 1,
   "wind_deg": 0,
   "wind_gust": 1,
   "sunrise": 1797398640,
@@ -1712,7 +1712,10 @@
     "description": "пасмурно",
     "icon": "04"
    }
-  ]
+  ],
+  "clouds": 100,
+  "pressure": 1004,
+  "humidity": 100
  },
  "hourly": [
   {
