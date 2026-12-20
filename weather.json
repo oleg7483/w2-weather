@@ -15,7 +15,7 @@
  "main": {
   "temp": 0.5,
   "feels_like": 0.5,
-  "temp_min": -0.3,
+  "temp_min": -0.2,
   "temp_max": 1.4,
   "pressure": 1004,
   "humidity": 96,
