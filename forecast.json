@@ -1651,22 +1651,22 @@
    "sunrise": 1798090140,
    "sunset": 1798119360,
    "temp": {
-    "day": 0.25,
-    "min": -0.5,
+    "day": 0.2,
+    "min": -0.6,
     "max": 1.0,
-    "night": -0.5,
+    "night": -0.6,
     "eve": 1.0,
-    "morn": -0.5
+    "morn": -0.6
    },
    "feels_like": {
-    "day": 0.25,
-    "night": -0.5,
+    "day": 0.2,
+    "night": -0.6,
     "eve": 1.0,
-    "morn": -0.5
+    "morn": -0.6
    },
    "pressure": 1011,
    "humidity": 95,
-   "dew_point": -0.75,
+   "dew_point": -0.8,
    "wind_speed": 3,
    "wind_deg": 116,
    "wind_gust": 6,
@@ -4354,7 +4354,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-20T06:10:08+00:00",
+  "generated_at": "2026-12-20T07:10:08+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
@@ -4487,7 +4487,7 @@
    {
     "date": "2026-12-24",
     "sources": 3,
-    "tmin": -0.5,
+    "tmin": -0.6,
     "tmax": 1.0,
     "spread": [
      0.6,
