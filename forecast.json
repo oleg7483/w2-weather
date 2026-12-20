@@ -8,8 +8,8 @@
    "main": {
     "temp": -0.5,
     "feels_like": -0.5,
-    "temp_min": -0.6,
-    "temp_max": -0.5,
+    "temp_min": -0.5,
+    "temp_max": -0.2,
     "pressure": 1005,
     "sea_level": 1005,
     "grnd_level": 1005,
@@ -1761,11 +1761,11 @@
   },
   {
    "dt": 1797724800,
-   "temp": -0.6,
-   "feels_like": -0.6,
+   "temp": -0.2,
+   "feels_like": -0.2,
    "pressure": 1005,
    "humidity": 95,
-   "dew_point": -1.6,
+   "dew_point": -1.2,
    "clouds": 100,
    "visibility": 24140,
    "wind_speed": 4,
@@ -4357,7 +4357,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-20T00:10:10+00:00",
+  "generated_at": "2026-12-20T01:10:09+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
