@@ -1692,7 +1692,7 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1797765302,
+  "dt": 1797766202,
   "temp": 1.0,
   "feels_like": 1.0,
   "dew_point": -11.6,
@@ -1704,15 +1704,15 @@
   "sunset": 1797427920,
   "weather": [
    {
-    "id": 741,
-    "main": "Fog",
-    "description": "изморозь, туман",
-    "icon": "50"
+    "id": 804,
+    "main": "Clouds",
+    "description": "пасмурно",
+    "icon": "04"
    }
   ],
   "clouds": 100,
   "pressure": 1002,
-  "humidity": 96
+  "humidity": 98
  },
  "hourly": [
   {
