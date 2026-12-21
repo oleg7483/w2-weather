@@ -16,9 +16,9 @@
   "temp": 1.0,
   "feels_like": 1.0,
   "temp_min": 1.1,
-  "temp_max": 2.7,
-  "pressure": 1004,
-  "humidity": 100,
+  "temp_max": 2.5,
+  "pressure": 1005,
+  "humidity": 99,
   "sea_level": 1007,
   "grnd_level": 1007
  },
