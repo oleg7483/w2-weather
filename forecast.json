@@ -1033,7 +1033,7 @@
     "gust": 7
    },
    "visibility": 24140,
-   "pop": 0.05,
+   "pop": 0.03,
    "sys": {
     "pod": "d"
    },
@@ -1144,7 +1144,7 @@
     "gust": 5
    },
    "visibility": 24140,
-   "pop": 0.07,
+   "pop": 0.12,
    "sys": {
     "pod": "n"
    },
@@ -1181,7 +1181,7 @@
     "gust": 6
    },
    "visibility": 24140,
-   "pop": 0.05,
+   "pop": 0.07,
    "sys": {
     "pod": "n"
    },
@@ -1218,7 +1218,7 @@
     "gust": 6
    },
    "visibility": 24140,
-   "pop": 0.03,
+   "pop": 0.07,
    "sys": {
     "pod": "n"
    },
@@ -1292,7 +1292,7 @@
     "gust": 6
    },
    "visibility": 19520,
-   "pop": 0.01,
+   "pop": 0.02,
    "sys": {
     "pod": "d"
    },
@@ -1440,7 +1440,7 @@
     "gust": 8
    },
    "visibility": 24140,
-   "pop": 0.3,
+   "pop": 0.28,
    "sys": {
     "pod": "n"
    },
@@ -1480,7 +1480,7 @@
     "gust": 7
    },
    "visibility": 14820,
-   "pop": 0.23,
+   "pop": 0.19,
    "sys": {
     "pod": "n"
    },
@@ -1526,10 +1526,10 @@
    "humidity": 100,
    "dew_point": 1.8,
    "wind_speed": 2,
-   "wind_deg": 138,
+   "wind_deg": 137,
    "wind_gust": 4,
    "clouds": 100,
-   "pop": 0.0,
+   "pop": 0.03,
    "rain": 0,
    "snow": 0,
    "weather": [
@@ -1808,11 +1808,11 @@
   },
   {
    "dt": 1797818400,
-   "temp": 1.1,
-   "feels_like": 1.1,
+   "temp": 1.0,
+   "feels_like": 1.0,
    "pressure": 1005,
    "humidity": 100,
-   "dew_point": 1.1,
+   "dew_point": 1.0,
    "clouds": 100,
    "visibility": 60,
    "wind_speed": 2,
@@ -3292,7 +3292,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 7,
-   "pop": 0.01,
+   "pop": 0.0,
    "weather": [
     {
      "id": 804,
@@ -3512,7 +3512,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 7,
-   "pop": 0.05,
+   "pop": 0.03,
    "weather": [
     {
      "id": 804,
@@ -3534,7 +3534,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 7,
-   "pop": 0.09,
+   "pop": 0.04,
    "weather": [
     {
      "id": 804,
@@ -3556,7 +3556,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.09,
+   "pop": 0.06,
    "weather": [
     {
      "id": 804,
@@ -3666,7 +3666,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.09,
+   "pop": 0.1,
    "weather": [
     {
      "id": 804,
@@ -3688,7 +3688,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.08,
+   "pop": 0.11,
    "weather": [
     {
      "id": 804,
@@ -3710,7 +3710,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 5,
-   "pop": 0.07,
+   "pop": 0.12,
    "weather": [
     {
      "id": 804,
@@ -3732,7 +3732,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.07,
+   "pop": 0.11,
    "weather": [
     {
      "id": 804,
@@ -3754,7 +3754,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.06,
+   "pop": 0.08,
    "weather": [
     {
      "id": 804,
@@ -3776,7 +3776,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.05,
+   "pop": 0.07,
    "weather": [
     {
      "id": 804,
@@ -3798,7 +3798,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.05,
+   "pop": 0.08,
    "weather": [
     {
      "id": 804,
@@ -3820,7 +3820,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.04,
+   "pop": 0.08,
    "weather": [
     {
      "id": 804,
@@ -3842,7 +3842,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.03,
+   "pop": 0.07,
    "weather": [
     {
      "id": 804,
@@ -3864,7 +3864,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 5,
-   "pop": 0.03,
+   "pop": 0.05,
    "weather": [
     {
      "id": 804,
@@ -3886,7 +3886,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 5,
-   "pop": 0.03,
+   "pop": 0.04,
    "weather": [
     {
      "id": 804,
@@ -3952,7 +3952,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.01,
+   "pop": 0.03,
    "weather": [
     {
      "id": 804,
@@ -3974,7 +3974,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 6,
-   "pop": 0.01,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -4216,7 +4216,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 7,
-   "pop": 0.31,
+   "pop": 0.29,
    "weather": [
     {
      "id": 804,
@@ -4238,7 +4238,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.3,
+   "pop": 0.28,
    "weather": [
     {
      "id": 301,
@@ -4260,7 +4260,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.27,
+   "pop": 0.26,
    "weather": [
     {
      "id": 301,
@@ -4304,7 +4304,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 7,
-   "pop": 0.23,
+   "pop": 0.19,
    "weather": [
     {
      "id": 511,
@@ -4326,7 +4326,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 7,
-   "pop": 0.22,
+   "pop": 0.2,
    "weather": [
     {
      "id": 511,
@@ -4360,7 +4360,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-21T02:10:08+00:00",
+  "generated_at": "2026-12-21T03:10:08+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
