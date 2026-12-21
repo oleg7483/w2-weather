@@ -15,8 +15,8 @@
  "main": {
   "temp": 1.2,
   "feels_like": 1.2,
-  "temp_min": 1.1,
-  "temp_max": 2.5,
+  "temp_min": 1.0,
+  "temp_max": 2.4,
   "pressure": 1006,
   "humidity": 99,
   "sea_level": 1007,
