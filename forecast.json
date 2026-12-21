@@ -1695,9 +1695,9 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1797819302,
-  "temp": 1.0,
-  "feels_like": 1.0,
+  "dt": 1797820202,
+  "temp": 1.1,
+  "feels_like": 1.1,
   "dew_point": -11.6,
   "visibility": 10000,
   "wind_speed": 1,
@@ -1709,12 +1709,12 @@
    {
     "id": 741,
     "main": "Fog",
-    "description": "туман",
+    "description": "изморозь, туман",
     "icon": "50"
    }
   ],
   "clouds": 100,
-  "pressure": 1005,
+  "pressure": 1006,
   "humidity": 99
  },
  "hourly": [

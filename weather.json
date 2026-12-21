@@ -7,14 +7,14 @@
   {
    "id": 741,
    "main": "Fog",
-   "description": "туман",
+   "description": "изморозь, туман",
    "icon": "50"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 1.0,
-  "feels_like": 1.0,
+  "temp": 1.1,
+  "feels_like": 1.1,
   "temp_min": 1.1,
   "temp_max": 2.5,
   "pressure": 1005,
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 100
  },
- "dt": 1797819302,
+ "dt": 1797820202,
  "sys": {
   "country": "UA",
   "sunrise": 1797830820,
