@@ -5,10 +5,10 @@
  },
  "weather": [
   {
-   "id": 804,
-   "main": "Clouds",
-   "description": "пасмурно",
-   "icon": "04"
+   "id": 741,
+   "main": "Fog",
+   "description": "туман",
+   "icon": "50"
   }
  ],
  "base": "stations",
