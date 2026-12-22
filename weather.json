@@ -13,8 +13,8 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 2.9,
-  "feels_like": -0.8,
+  "temp": 3.9,
+  "feels_like": 3.9,
   "temp_min": 1.7,
   "temp_max": 4.4
  },
@@ -23,7 +23,7 @@
   "speed": 5,
   "deg": 130
  },
- "dt": 1797933610,
+ "dt": 1797934623,
  "sys": {
   "country": "UA"
  },
