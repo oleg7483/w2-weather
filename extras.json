@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-22T11:10:08+00:00",
+ "generated_at": "2026-12-22T12:10:10+00:00",
  "days": [
   {
    "date": "2026-12-22",
-   "sources": 5,
+   "sources": 4,
    "fog_hours": [
     0,
     1,
     2
    ],
    "tmin": 1.1,
-   "tmax": 3.0,
+   "tmax": 3.3,
    "spread": [
     2.3,
     4.3
@@ -21,7 +21,7 @@
    "date": "2026-12-23",
    "sources": 5,
    "tmin": 1.1,
-   "tmax": 2.1,
+   "tmax": 2.0,
    "spread": [
     1.8,
     3.4
@@ -32,6 +32,7 @@
    "date": "2026-12-24",
    "sources": 5,
    "ice_hours": [
+    15,
     17
    ],
    "tmin": 0.3,
@@ -69,8 +70,8 @@
    "ice_hours": [
     25
    ],
-   "tmin": -0.6,
-   "tmax": 0.7,
+   "tmin": 0.0,
+   "tmax": 0.8,
    "spread": [
     -0.1,
     2.2
