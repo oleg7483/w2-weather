@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:10:10+00:00",
+ "generated_at": "2026-12-22T14:10:08+00:00",
  "days": [
   {
    "date": "2026-12-22",
@@ -42,12 +42,6 @@
   {
    "date": "2026-12-25",
    "sources": 4,
-   "fog_hours": [
-    29
-   ],
-   "ice_hours": [
-    29
-   ],
    "tmin": 0.0,
    "tmax": 0.8,
    "spread": [
@@ -59,13 +53,6 @@
   {
    "date": "2026-12-26",
    "sources": 3,
-   "fog_hours": [
-    5,
-    25
-   ],
-   "ice_hours": [
-    25
-   ],
    "tmin": 0.0,
    "tmax": 0.8,
    "spread": [
