@@ -5,37 +5,37 @@
  },
  "weather": [
   {
-   "id": 801,
+   "id": 804,
    "main": "Clouds",
-   "description": "малооблачно",
-   "icon": "02d"
+   "description": "пасмурно",
+   "icon": "04"
   }
  ],
  "base": "stations",
  "main": {
   "temp": 2.7,
   "feels_like": -1.1,
-  "temp_min": 1.1,
-  "temp_max": 3.0,
-  "pressure": 1027,
-  "humidity": 88,
-  "sea_level": 1027,
-  "grnd_level": 1011
+  "temp_min": 0.1,
+  "temp_max": 0.8,
+  "pressure": 1025,
+  "humidity": 97,
+  "sea_level": 1022,
+  "grnd_level": 1022
  },
- "visibility": 45880,
+ "visibility": 10000,
  "wind": {
-  "speed": 12.7,
-  "deg": 115,
-  "gust": 27.7
+  "speed": 3,
+  "deg": 0,
+  "gust": 7
  },
  "clouds": {
-  "all": 89
+  "all": 100
  },
  "dt": 1797935405,
  "sys": {
   "country": "UA",
-  "sunrise": 1797917280,
-  "sunset": 1797946500
+  "sunrise": 1798176540,
+  "sunset": 1798205760
  },
  "timezone": 7200,
  "id": 710374,
