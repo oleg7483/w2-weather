@@ -24,14 +24,14 @@
  },
  "visibility": 32920,
  "wind": {
-  "speed": 11.1,
-  "deg": 119,
+  "speed": 11.3,
+  "deg": 121,
   "gust": 23.0
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798049703,
+ "dt": 1798050605,
  "sys": {
   "country": "UA",
   "sunrise": 1798003680,
