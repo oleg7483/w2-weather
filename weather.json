@@ -14,24 +14,24 @@
  "base": "stations",
  "main": {
   "temp": 0.5,
-  "feels_like": -3.1,
+  "feels_like": -3.0,
   "temp_min": 0.2,
   "temp_max": 0.9,
-  "pressure": 1028,
+  "pressure": 1029,
   "humidity": 94,
-  "sea_level": 1027,
-  "grnd_level": 1027
+  "sea_level": 1029,
+  "grnd_level": 1013
  },
- "visibility": 10000,
+ "visibility": 31460,
  "wind": {
-  "speed": 4,
-  "deg": 134,
-  "gust": 7
+  "speed": 9.4,
+  "deg": 122,
+  "gust": 21.6
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798062302,
+ "dt": 1798063221,
  "sys": {
   "country": "UA",
   "sunrise": 1798090140,
