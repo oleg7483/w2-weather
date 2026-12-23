@@ -20,18 +20,18 @@
   "pressure": 1029,
   "humidity": 93,
   "sea_level": 1029,
-  "grnd_level": 1013
+  "grnd_level": 1012
  },
- "visibility": 32940,
+ "visibility": 32920,
  "wind": {
-  "speed": 12.2,
-  "deg": 118,
+  "speed": 11.9,
+  "deg": 119,
   "gust": 24.5
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798046102,
+ "dt": 1798047003,
  "sys": {
   "country": "UA",
   "sunrise": 1798003680,
