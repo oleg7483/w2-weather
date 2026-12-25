@@ -15,28 +15,30 @@
  "main": {
   "temp": 0.5,
   "feels_like": -3.5,
-  "temp_min": 0.4,
-  "temp_max": 3.1,
-  "pressure": 1021,
-  "sea_level": 1021,
-  "grnd_level": 1005,
-  "humidity": 96
+  "temp_min": 0.2,
+  "temp_max": 1.4,
+  "pressure": 1020,
+  "humidity": 96,
+  "sea_level": 1022,
+  "grnd_level": 1022
  },
- "visibility": 25880,
+ "visibility": 10000,
  "wind": {
-  "speed": 13.0,
-  "deg": 71,
-  "gust": 26.6
+  "speed": 3,
+  "deg": 60,
+  "gust": 8
+ },
+ "clouds": {
+  "all": 100
  },
  "dt": 1798236019,
  "sys": {
-  "country": "UA"
+  "country": "UA",
+  "sunrise": 1798262940,
+  "sunset": 1798292220
  },
  "timezone": 7200,
  "id": 710374,
  "name": "Чугуев",
- "cod": 200,
- "clouds": {
-  "all": 100
- }
+ "cod": 200
 }
