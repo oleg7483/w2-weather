@@ -1716,26 +1716,26 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798218903,
-  "temp": 0.5,
-  "feels_like": -3.7,
-  "dew_point": -0.1,
-  "visibility": 9920,
-  "wind_speed": 13.9,
-  "wind_deg": 73,
+  "dt": 1798219806,
+  "temp": 0.4,
+  "feels_like": -3.9,
+  "dew_point": -0.2,
+  "visibility": 8780,
+  "wind_speed": 14.8,
+  "wind_deg": 72,
   "sunrise": 1798176540,
   "sunset": 1798205760,
   "weather": [
    {
-    "id": 804,
-    "main": "Clouds",
-    "description": "пасмурно",
-    "icon": "04"
+    "id": 300,
+    "main": "Drizzle",
+    "description": "слабая морось",
+    "icon": "09"
    }
   ],
   "sea_level": 1021,
   "grnd_level": 1005,
-  "clouds": 100,
+  "clouds": 99,
   "pressure": 1021,
   "humidity": 96,
   "wind_gust": 32.0
