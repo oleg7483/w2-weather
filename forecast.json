@@ -1719,21 +1719,21 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798221603,
+  "dt": 1798222502,
   "temp": 0.5,
   "feels_like": -3.9,
   "dew_point": 0.1,
-  "visibility": 6480,
-  "wind_speed": 16.1,
-  "wind_deg": 74,
+  "visibility": 8520,
+  "wind_speed": 16.0,
+  "wind_deg": 76,
   "sunrise": 1798176540,
   "sunset": 1798205760,
   "weather": [
    {
-    "id": 300,
-    "main": "Drizzle",
-    "description": "слабая морось",
-    "icon": "09"
+    "id": 511,
+    "main": "Rain",
+    "description": "ледяная морось",
+    "icon": "13"
    }
   ],
   "sea_level": 1021,
@@ -1741,7 +1741,7 @@
   "clouds": 100,
   "pressure": 1021,
   "humidity": 97,
-  "wind_gust": 32.0
+  "wind_gust": 32.4
  },
  "hourly": [
   {
