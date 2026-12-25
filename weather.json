@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 511,
-   "main": "Rain",
-   "description": "ледяная морось",
-   "icon": "13"
+   "id": 804,
+   "main": "Clouds",
+   "description": "пасмурно",
+   "icon": "04"
   }
  ],
  "base": "stations",
  "main": {
   "temp": 0.5,
-  "feels_like": -3.4,
+  "feels_like": -3.3,
   "temp_min": -0.4,
   "temp_max": 0.9,
   "pressure": 1022,
@@ -22,16 +22,16 @@
   "sea_level": 1022,
   "grnd_level": 1005
  },
- "visibility": 15420,
+ "visibility": 17460,
  "wind": {
-  "speed": 11.5,
-  "deg": 76,
+  "speed": 11.3,
+  "deg": 73,
   "gust": 23.8
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798229702,
+ "dt": 1798230603,
  "sys": {
   "country": "UA",
   "sunrise": 1798176540,
