@@ -1731,11 +1731,11 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798295403,
+  "dt": 1798296302,
   "temp": 0.7,
   "feels_like": -2.6,
   "dew_point": 0.4,
-  "visibility": 19740,
+  "visibility": 19980,
   "wind_speed": 8.9,
   "wind_deg": 32,
   "sunrise": 1798262940,
