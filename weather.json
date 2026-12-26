@@ -8,19 +8,19 @@
    "id": 801,
    "main": "Clouds",
    "description": "малооблачно",
-   "icon": "02n"
+   "icon": "02d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 0.4,
+  "temp": 0.3,
   "feels_like": -3.5,
   "temp_min": 0.0,
   "temp_max": 1.4,
   "pressure": 1022,
   "humidity": 97,
   "sea_level": 1022,
-  "grnd_level": 1006
+  "grnd_level": 1005
  },
  "visibility": 27220,
  "wind": {
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 100
  },
- "dt": 1798251301,
+ "dt": 1798252205,
  "sys": {
   "country": "UA",
   "sunrise": 1798262940,
