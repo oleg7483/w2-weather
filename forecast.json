@@ -1722,7 +1722,7 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798253101,
+  "dt": 1798254005,
   "temp": 0.3,
   "feels_like": -3.5,
   "dew_point": -0.1,
