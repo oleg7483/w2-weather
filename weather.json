@@ -22,16 +22,16 @@
   "sea_level": 1024,
   "grnd_level": 1008
  },
- "visibility": 19980,
+ "visibility": 20220,
  "wind": {
-  "speed": 8.9,
-  "deg": 32,
+  "speed": 8.6,
+  "deg": 33,
   "gust": 18.4
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798296302,
+ "dt": 1798297206,
  "sys": {
   "country": "UA",
   "sunrise": 1798262940,
