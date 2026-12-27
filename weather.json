@@ -5,10 +5,10 @@
  },
  "weather": [
   {
-   "id": 301,
-   "main": "Drizzle",
-   "description": "морось",
-   "icon": "09"
+   "id": 500,
+   "main": "Rain",
+   "description": "небольшой дождь",
+   "icon": "10"
   }
  ],
  "base": "stations",
@@ -17,16 +17,16 @@
   "feels_like": -4.0,
   "temp_min": -0.4,
   "temp_max": 0.7,
-  "pressure": 1020,
+  "pressure": 1019,
   "humidity": 96,
-  "sea_level": 1020,
-  "grnd_level": 1004
+  "sea_level": 1022,
+  "grnd_level": 1022
  },
- "visibility": 13720,
+ "visibility": 10000,
  "wind": {
-  "speed": 8.7,
-  "deg": 97,
-  "gust": 18.4
+  "speed": 3,
+  "deg": 0,
+  "gust": 6
  },
  "clouds": {
   "all": 100
