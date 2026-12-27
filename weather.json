@@ -5,10 +5,10 @@
  },
  "weather": [
   {
-   "id": 804,
-   "main": "Clouds",
-   "description": "пасмурно",
-   "icon": "04"
+   "id": 301,
+   "main": "Drizzle",
+   "description": "морось",
+   "icon": "09"
   }
  ],
  "base": "stations",
@@ -22,16 +22,16 @@
   "sea_level": 1021,
   "grnd_level": 1004
  },
- "visibility": 11720,
+ "visibility": 12380,
  "wind": {
   "speed": 9.0,
-  "deg": 92,
+  "deg": 95,
   "gust": 18.4
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798391703,
+ "dt": 1798392604,
  "sys": {
   "country": "UA",
   "sunrise": 1798349340,
