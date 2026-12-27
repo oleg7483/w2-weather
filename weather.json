@@ -5,37 +5,27 @@
  },
  "weather": [
   {
-   "id": 301,
-   "main": "Drizzle",
-   "description": "морось",
-   "icon": "09"
+   "id": 804,
+   "main": "Clouds",
+   "description": "пасмурно",
+   "icon": "04"
   }
  ],
  "base": "stations",
  "main": {
   "temp": -0.5,
   "feels_like": -3.7,
-  "temp_min": -0.4,
-  "temp_max": 0.7,
-  "pressure": 1020,
-  "humidity": 97,
-  "sea_level": 1020,
-  "grnd_level": 1003
+  "temp_min": -0.3,
+  "temp_max": 2.1
  },
- "visibility": 10540,
+ "visibility": 10000,
  "wind": {
-  "speed": 6.2,
-  "deg": 100,
-  "gust": 13.7
- },
- "clouds": {
-  "all": 99
+  "speed": 2,
+  "deg": 91
  },
  "dt": 1798407902,
  "sys": {
-  "country": "UA",
-  "sunrise": 1798349340,
-  "sunset": 1798378680
+  "country": "UA"
  },
  "timezone": 7200,
  "id": 710374,
