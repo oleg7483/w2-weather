@@ -1798,7 +1798,7 @@
    "clouds": 100,
    "visibility": 24140,
    "wind_speed": 3,
-   "wind_deg": 62,
+   "wind_deg": 0,
    "wind_gust": 5,
    "pop": 0.0,
    "weather": [
@@ -4386,7 +4386,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-27T00:10:08+00:00",
+  "generated_at": "2026-12-27T01:10:11+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
