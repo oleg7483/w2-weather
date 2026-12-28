@@ -1722,21 +1722,21 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798467302,
+  "dt": 1798468203,
   "temp": 0.4,
   "feels_like": -2.1,
   "dew_point": 0.4,
-  "visibility": 18660,
+  "visibility": 17960,
   "wind_speed": 2.9,
-  "wind_deg": 97,
+  "wind_deg": 90,
   "sunrise": 1798435800,
   "sunset": 1798465080,
   "weather": [
    {
-    "id": 804,
-    "main": "Clouds",
-    "description": "пасмурно",
-    "icon": "04"
+    "id": 741,
+    "main": "Fog",
+    "description": "изморозь, туман",
+    "icon": "50"
    }
   ],
   "sea_level": 1013,
