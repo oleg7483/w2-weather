@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 300,
-   "main": "Drizzle",
-   "description": "слабая морось",
-   "icon": "09"
+   "id": 741,
+   "main": "Fog",
+   "description": "изморозь, туман",
+   "icon": "50"
   }
  ],
  "base": "stations",
  "main": {
   "temp": -0.5,
-  "feels_like": -3.6,
+  "feels_like": -3.4,
   "temp_min": -0.4,
   "temp_max": 1.4,
   "pressure": 1017,
@@ -22,16 +22,16 @@
   "sea_level": 1017,
   "grnd_level": 1001
  },
- "visibility": 10920,
+ "visibility": 10160,
  "wind": {
-  "speed": 5.2,
-  "deg": 115,
+  "speed": 4.7,
+  "deg": 113,
   "gust": 10.4
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798424101,
+ "dt": 1798425002,
  "sys": {
   "country": "UA",
   "sunrise": 1798435800,
