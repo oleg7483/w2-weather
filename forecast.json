@@ -1719,11 +1719,11 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798483504,
+  "dt": 1798484406,
   "temp": 0.6,
   "feels_like": -2.2,
   "dew_point": 0.3,
-  "visibility": 7660,
+  "visibility": 8140,
   "wind_speed": 5.2,
   "wind_deg": 102,
   "sunrise": 1798435800,
