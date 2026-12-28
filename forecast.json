@@ -1728,21 +1728,21 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798434901,
+  "dt": 1798435806,
   "temp": -0.3,
   "feels_like": -3.1,
   "dew_point": -0.6,
-  "visibility": 20840,
-  "wind_speed": 4.2,
-  "wind_deg": 110,
+  "visibility": 21200,
+  "wind_speed": 4.3,
+  "wind_deg": 114,
   "sunrise": 1798435800,
   "sunset": 1798465080,
   "weather": [
    {
-    "id": 741,
-    "main": "Fog",
-    "description": "изморозь, туман",
-    "icon": "50"
+    "id": 804,
+    "main": "Clouds",
+    "description": "пасмурно",
+    "icon": "04"
    }
   ],
   "sea_level": 1017,
