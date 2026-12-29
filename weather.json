@@ -15,18 +15,18 @@
  "main": {
   "temp": 1.1,
   "feels_like": -2.0,
-  "temp_min": 0.8,
+  "temp_min": 1.0,
   "temp_max": 3.1,
   "pressure": 998,
-  "humidity": 95,
-  "sea_level": 1014,
-  "grnd_level": 998
+  "humidity": 98,
+  "sea_level": 995,
+  "grnd_level": 995
  },
- "visibility": 10720,
+ "visibility": 10000,
  "wind": {
-  "speed": 7.3,
-  "deg": 250,
-  "gust": 14.4
+  "speed": 3,
+  "deg": 230,
+  "gust": 5
  },
  "clouds": {
   "all": 100
