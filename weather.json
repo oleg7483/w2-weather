@@ -5,33 +5,33 @@
  },
  "weather": [
   {
-   "id": 511,
-   "main": "Rain",
-   "description": "ледяной дождь",
-   "icon": "13"
+   "id": 804,
+   "main": "Clouds",
+   "description": "пасмурно",
+   "icon": "04"
   }
  ],
  "base": "stations",
  "main": {
   "temp": 1.2,
-  "feels_like": -1.8,
+  "feels_like": -1.9,
   "temp_min": 0.8,
   "temp_max": 3.1,
   "pressure": 997,
-  "humidity": 97,
+  "humidity": 96,
   "sea_level": 1013,
   "grnd_level": 997
  },
- "visibility": 13400,
+ "visibility": 12500,
  "wind": {
-  "speed": 6.4,
-  "deg": 243,
+  "speed": 7.0,
+  "deg": 249,
   "gust": 14.4
  },
  "clouds": {
   "all": 99
  },
- "dt": 1798575302,
+ "dt": 1798576203,
  "sys": {
   "country": "UA",
   "sunrise": 1798522200,
