@@ -1725,11 +1725,11 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798508702,
+  "dt": 1798509603,
   "temp": 1.0,
   "feels_like": -1.9,
   "dew_point": 0.8,
-  "visibility": 4960,
+  "visibility": 5060,
   "wind_speed": 6.2,
   "wind_deg": 126,
   "sunrise": 1798522200,
