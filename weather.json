@@ -13,25 +13,25 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 2.3,
+  "temp": 2.2,
   "feels_like": -0.3,
   "temp_min": 0.8,
   "temp_max": 3.1,
-  "pressure": 995,
-  "humidity": 96,
-  "sea_level": 995,
-  "grnd_level": 995
+  "pressure": 996,
+  "humidity": 94,
+  "sea_level": 1012,
+  "grnd_level": 996
  },
- "visibility": 10000,
+ "visibility": 10540,
  "wind": {
-  "speed": 2,
-  "deg": 0,
-  "gust": 5
+  "speed": 4.3,
+  "deg": 222,
+  "gust": 9.0
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798552803,
+ "dt": 1798553704,
  "sys": {
   "country": "UA",
   "sunrise": 1798522200,
