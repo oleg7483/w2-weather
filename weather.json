@@ -17,10 +17,10 @@
   "feels_like": -0.2,
   "temp_min": 0.9,
   "temp_max": 2.9,
-  "pressure": 1010,
+  "pressure": 994,
   "humidity": 98,
-  "sea_level": 1011,
-  "grnd_level": 1011
+  "sea_level": 995,
+  "grnd_level": 995
  },
  "visibility": 10000,
  "wind": {
