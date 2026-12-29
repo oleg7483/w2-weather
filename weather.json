@@ -5,16 +5,16 @@
  },
  "weather": [
   {
-   "id": 300,
-   "main": "Drizzle",
-   "description": "слабая морось",
-   "icon": "09"
+   "id": 511,
+   "main": "Rain",
+   "description": "ледяная морось",
+   "icon": "13"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 1.0,
-  "feels_like": -1.9,
+  "temp": 1.1,
+  "feels_like": -1.8,
   "temp_min": 0.9,
   "temp_max": 2.8,
   "pressure": 1011,
@@ -22,7 +22,7 @@
   "sea_level": 1011,
   "grnd_level": 995
  },
- "visibility": 5080,
+ "visibility": 5100,
  "wind": {
   "speed": 6.2,
   "deg": 126,
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 100
  },
- "dt": 1798510502,
+ "dt": 1798511403,
  "sys": {
   "country": "UA",
   "sunrise": 1798522200,
