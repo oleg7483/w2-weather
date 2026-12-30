@@ -333,7 +333,7 @@
    "wind": {
     "speed": 2,
     "deg": 211,
-    "gust": 2
+    "gust": 3
    },
    "visibility": 24140,
    "pop": 0.0,
@@ -2271,7 +2271,7 @@
    "visibility": 24140,
    "wind_speed": 2,
    "wind_deg": 211,
-   "wind_gust": 2,
+   "wind_gust": 3,
    "pop": 0.0,
    "weather": [
     {
@@ -2689,7 +2689,7 @@
    "visibility": 24140,
    "wind_speed": 4,
    "wind_deg": 158,
-   "wind_gust": 7,
+   "wind_gust": 6,
    "pop": 0.0,
    "weather": [
     {
@@ -4374,7 +4374,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-30T12:10:09+00:00",
+  "generated_at": "2026-12-30T13:10:10+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
