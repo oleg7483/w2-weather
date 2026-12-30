@@ -145,7 +145,7 @@
     "gust": 5
    },
    "visibility": 9940,
-   "pop": 0.0,
+   "pop": 0.01,
    "sys": {
     "pod": "d"
    },
@@ -262,7 +262,7 @@
     "gust": 3
    },
    "visibility": 24140,
-   "pop": 0.01,
+   "pop": 0.04,
    "sys": {
     "pod": "n"
    },
@@ -299,7 +299,7 @@
     "gust": 4
    },
    "visibility": 24140,
-   "pop": 0.0,
+   "pop": 0.01,
    "sys": {
     "pod": "n"
    },
@@ -780,7 +780,7 @@
     "gust": 10
    },
    "visibility": 24140,
-   "pop": 0.01,
+   "pop": 0.0,
    "sys": {
     "pod": "d"
    },
@@ -928,7 +928,7 @@
     "gust": 11
    },
    "visibility": 24140,
-   "pop": 0.0,
+   "pop": 0.01,
    "sys": {
     "pod": "n"
    },
@@ -965,7 +965,7 @@
     "gust": 11
    },
    "visibility": 24140,
-   "pop": 0.02,
+   "pop": 0.03,
    "sys": {
     "pod": "n"
    },
@@ -1002,7 +1002,7 @@
     "gust": 11
    },
    "visibility": 24140,
-   "pop": 0.14,
+   "pop": 0.2,
    "sys": {
     "pod": "d"
    },
@@ -1039,7 +1039,7 @@
     "gust": 11
    },
    "visibility": 24140,
-   "pop": 0.38,
+   "pop": 0.48,
    "sys": {
     "pod": "d"
    },
@@ -1079,7 +1079,7 @@
     "gust": 11
    },
    "visibility": 13020,
-   "pop": 0.64,
+   "pop": 0.73,
    "sys": {
     "pod": "d"
    },
@@ -1119,7 +1119,7 @@
     "gust": 11
    },
    "visibility": 200,
-   "pop": 0.75,
+   "pop": 0.73,
    "sys": {
     "pod": "d"
    },
@@ -1159,7 +1159,7 @@
     "gust": 11
    },
    "visibility": 3620,
-   "pop": 0.64,
+   "pop": 0.61,
    "sys": {
     "pod": "n"
    },
@@ -1313,7 +1313,7 @@
     "gust": 9
    },
    "visibility": 24140,
-   "pop": 0.07,
+   "pop": 0.02,
    "sys": {
     "pod": "d"
    },
@@ -1350,7 +1350,7 @@
     "gust": 9
    },
    "visibility": 24140,
-   "pop": 0.08,
+   "pop": 0.01,
    "sys": {
     "pod": "d"
    },
@@ -1387,7 +1387,7 @@
     "gust": 11
    },
    "visibility": 24140,
-   "pop": 0.01,
+   "pop": 0.0,
    "sys": {
     "pod": "d"
    },
@@ -1544,7 +1544,7 @@
    "wind_deg": 214,
    "wind_gust": 5,
    "clouds": 100,
-   "pop": 0.28,
+   "pop": 0.29,
    "rain": 0,
    "snow": 0,
    "weather": [
@@ -1618,7 +1618,7 @@
    "wind_deg": 148,
    "wind_gust": 10,
    "clouds": 100,
-   "pop": 0.02,
+   "pop": 0.0,
    "rain": 0,
    "snow": 0,
    "weather": [
@@ -1655,7 +1655,7 @@
    "wind_deg": 146,
    "wind_gust": 11,
    "clouds": 100,
-   "pop": 0.76,
+   "pop": 0.73,
    "rain": 4,
    "snow": 7,
    "weather": [
@@ -1945,7 +1945,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 5,
-   "pop": 0.0,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -1967,7 +1967,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 5,
-   "pop": 0.0,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -1989,7 +1989,7 @@
    "wind_speed": 3,
    "wind_deg": 0,
    "wind_gust": 5,
-   "pop": 0.03,
+   "pop": 0.05,
    "weather": [
     {
      "id": 804,
@@ -2121,7 +2121,7 @@
    "wind_speed": 2,
    "wind_deg": 0,
    "wind_gust": 4,
-   "pop": 0.04,
+   "pop": 0.06,
    "weather": [
     {
      "id": 804,
@@ -2143,7 +2143,7 @@
    "wind_speed": 2,
    "wind_deg": 0,
    "wind_gust": 3,
-   "pop": 0.01,
+   "pop": 0.04,
    "weather": [
     {
      "id": 804,
@@ -2165,7 +2165,7 @@
    "wind_speed": 2,
    "wind_deg": 0,
    "wind_gust": 4,
-   "pop": 0.0,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -2209,7 +2209,7 @@
    "wind_speed": 2,
    "wind_deg": 0,
    "wind_gust": 4,
-   "pop": 0.0,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -2231,7 +2231,7 @@
    "wind_speed": 2,
    "wind_deg": 0,
    "wind_gust": 3,
-   "pop": 0.0,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -3067,7 +3067,7 @@
    "wind_speed": 5,
    "wind_deg": 153,
    "wind_gust": 10,
-   "pop": 0.01,
+   "pop": 0.0,
    "weather": [
     {
      "id": 804,
@@ -3089,7 +3089,7 @@
    "wind_speed": 5,
    "wind_deg": 147,
    "wind_gust": 10,
-   "pop": 0.01,
+   "pop": 0.0,
    "weather": [
     {
      "id": 804,
@@ -3331,7 +3331,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.0,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -3353,7 +3353,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.0,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -3375,7 +3375,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.0,
+   "pop": 0.03,
    "weather": [
     {
      "id": 804,
@@ -3397,7 +3397,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.02,
+   "pop": 0.03,
    "weather": [
     {
      "id": 804,
@@ -3463,7 +3463,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.14,
+   "pop": 0.2,
    "weather": [
     {
      "id": 804,
@@ -3485,7 +3485,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 10,
-   "pop": 0.21,
+   "pop": 0.28,
    "weather": [
     {
      "id": 804,
@@ -3507,7 +3507,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 10,
-   "pop": 0.29,
+   "pop": 0.37,
    "weather": [
     {
      "id": 804,
@@ -3529,7 +3529,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.38,
+   "pop": 0.48,
    "weather": [
     {
      "id": 804,
@@ -3551,7 +3551,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.48,
+   "pop": 0.6,
    "weather": [
     {
      "id": 500,
@@ -3573,7 +3573,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.57,
+   "pop": 0.69,
    "weather": [
     {
      "id": 500,
@@ -3595,7 +3595,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.64,
+   "pop": 0.73,
    "weather": [
     {
      "id": 600,
@@ -3617,7 +3617,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.69,
+   "pop": 0.73,
    "weather": [
     {
      "id": 600,
@@ -3661,7 +3661,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.75,
+   "pop": 0.73,
    "weather": [
     {
      "id": 501,
@@ -3683,7 +3683,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.76,
+   "pop": 0.73,
    "weather": [
     {
      "id": 501,
@@ -3705,7 +3705,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.73,
+   "pop": 0.69,
    "weather": [
     {
      "id": 301,
@@ -3727,7 +3727,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.64,
+   "pop": 0.61,
    "weather": [
     {
      "id": 300,
@@ -3947,7 +3947,7 @@
    "wind_speed": 4,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.07,
+   "pop": 0.05,
    "weather": [
     {
      "id": 804,
@@ -3969,7 +3969,7 @@
    "wind_speed": 5,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.06,
+   "pop": 0.03,
    "weather": [
     {
      "id": 804,
@@ -3991,7 +3991,7 @@
    "wind_speed": 5,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.07,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -4013,7 +4013,7 @@
    "wind_speed": 5,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.09,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -4035,7 +4035,7 @@
    "wind_speed": 5,
    "wind_deg": 0,
    "wind_gust": 8,
-   "pop": 0.1,
+   "pop": 0.02,
    "weather": [
     {
      "id": 804,
@@ -4057,7 +4057,7 @@
    "wind_speed": 5,
    "wind_deg": 0,
    "wind_gust": 9,
-   "pop": 0.08,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -4079,7 +4079,7 @@
    "wind_speed": 5,
    "wind_deg": 0,
    "wind_gust": 10,
-   "pop": 0.05,
+   "pop": 0.01,
    "weather": [
     {
      "id": 804,
@@ -4101,7 +4101,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 10,
-   "pop": 0.02,
+   "pop": 0.0,
    "weather": [
     {
      "id": 804,
@@ -4123,7 +4123,7 @@
    "wind_speed": 6,
    "wind_deg": 0,
    "wind_gust": 11,
-   "pop": 0.01,
+   "pop": 0.0,
    "weather": [
     {
      "id": 804,
@@ -4365,7 +4365,7 @@
    "wind_speed": 5,
    "wind_deg": 0,
    "wind_gust": 10,
-   "pop": 0.06,
+   "pop": 0.03,
    "weather": [
     {
      "id": 804,
@@ -4377,7 +4377,7 @@
   }
  ],
  "lcf_extra": {
-  "generated_at": "2026-12-30T14:10:09+00:00",
+  "generated_at": "2026-12-30T15:10:09+00:00",
   "source": "local 5-model consensus",
   "days": [
    {
