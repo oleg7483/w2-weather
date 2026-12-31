@@ -15,27 +15,27 @@
  "main": {
   "temp": -0.1,
   "feels_like": -4.0,
-  "temp_min": -0.1,
-  "temp_max": 4.0,
+  "temp_min": -1.1,
+  "temp_max": 1.7,
   "pressure": 1010,
-  "humidity": 96,
-  "sea_level": 1026,
-  "grnd_level": 1010
+  "humidity": 92,
+  "sea_level": 1007,
+  "grnd_level": 1007
  },
- "visibility": 45560,
+ "visibility": 10000,
  "wind": {
-  "speed": 10.9,
-  "deg": 172,
-  "gust": 24.5
+  "speed": 4,
+  "deg": 165,
+  "gust": 7
  },
  "clouds": {
-  "all": 100
+  "all": 98
  },
  "dt": 1798753501,
  "sys": {
   "country": "UA",
-  "sunrise": 1798695000,
-  "sunset": 1798724460
+  "sunrise": 1798781400,
+  "sunset": 1798810920
  },
  "timezone": 7200,
  "id": 710374,
