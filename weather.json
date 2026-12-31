@@ -17,19 +17,19 @@
   "feels_like": -2.1,
   "temp_min": -0.4,
   "temp_max": 3.3,
-  "pressure": 1009,
+  "pressure": 1008,
   "humidity": 96,
-  "sea_level": 1025,
+  "sea_level": 1009,
   "grnd_level": 1009
  },
- "visibility": 27600,
+ "visibility": 10000,
  "wind": {
-  "speed": 3.4,
-  "deg": 162,
-  "gust": 6.5
+  "speed": 2,
+  "deg": 0,
+  "gust": 2
  },
  "clouds": {
-  "all": 94
+  "all": 99
  },
  "dt": 1798693203,
  "sys": {
