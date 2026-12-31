@@ -17,10 +17,10 @@
   "feels_like": -2.1,
   "temp_min": -0.4,
   "temp_max": 3.3,
-  "pressure": 1008,
+  "pressure": 1009,
   "humidity": 96,
   "sea_level": 1025,
-  "grnd_level": 1008
+  "grnd_level": 1009
  },
  "visibility": 27600,
  "wind": {
@@ -29,9 +29,9 @@
   "gust": 6.5
  },
  "clouds": {
-  "all": 95
+  "all": 94
  },
- "dt": 1798692302,
+ "dt": 1798693203,
  "sys": {
   "country": "UA",
   "sunrise": 1798695000,
