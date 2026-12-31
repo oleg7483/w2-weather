@@ -5,15 +5,15 @@
  },
  "weather": [
   {
-   "id": 801,
-   "main": "Clouds",
-   "description": "малооблачно",
-   "icon": "02d"
+   "id": 800,
+   "main": "Clear",
+   "description": "преимущественно ясно",
+   "icon": "01d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 3.4,
+  "temp": 3.5,
   "feels_like": 0.8,
   "temp_min": -0.2,
   "temp_max": 3.7,
@@ -22,16 +22,16 @@
   "sea_level": 1025,
   "grnd_level": 1009
  },
- "visibility": 47400,
+ "visibility": 48240,
  "wind": {
-  "speed": 6.4,
-  "deg": 164,
+  "speed": 6.5,
+  "deg": 161,
   "gust": 13.7
  },
  "clouds": {
-  "all": 70
+  "all": 71
  },
- "dt": 1798715702,
+ "dt": 1798716603,
  "sys": {
   "country": "UA",
   "sunrise": 1798695000,
