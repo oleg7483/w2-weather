@@ -1704,10 +1704,10 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798780501,
+  "dt": 1798781405,
   "temp": -0.5,
-  "feels_like": -4.6,
-  "dew_point": -1.9,
+  "feels_like": -4.7,
+  "dew_point": -2.0,
   "visibility": 42440,
   "wind_speed": 12.0,
   "wind_deg": 147,
