@@ -1,14 +1,11 @@
 {
- "generated_at": "2027-01-01T06:10:08+00:00",
+ "generated_at": "2027-01-01T07:10:08+00:00",
  "days": [
   {
    "date": "2027-01-01",
    "sources": 5,
    "ice_hours": [
     29
-   ],
-   "gololeditsa_hours": [
-    8
    ],
    "tmin": -1.2,
    "tmax": 1.8,
