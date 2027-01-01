@@ -17,16 +17,16 @@
   "feels_like": -4.2,
   "temp_min": -1.1,
   "temp_max": 1.7,
-  "pressure": 1010,
-  "humidity": 96,
-  "sea_level": 1026,
-  "grnd_level": 1010
+  "pressure": 1009,
+  "humidity": 92,
+  "sea_level": 1007,
+  "grnd_level": 1007
  },
- "visibility": 42420,
+ "visibility": 10000,
  "wind": {
-  "speed": 9.7,
-  "deg": 138,
-  "gust": 22.3
+  "speed": 4,
+  "deg": 157,
+  "gust": 7
  },
  "clouds": {
   "all": 100
