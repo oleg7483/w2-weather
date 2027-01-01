@@ -1,12 +1,9 @@
 {
- "generated_at": "2027-01-01T18:10:08+00:00",
+ "generated_at": "2027-01-01T19:10:09+00:00",
  "days": [
   {
    "date": "2027-01-01",
    "sources": 4,
-   "ice_hours": [
-    29
-   ],
    "tmin": -1.2,
    "tmax": 1.9,
    "spread": [
