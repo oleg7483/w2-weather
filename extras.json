@@ -1,24 +1,33 @@
 {
- "generated_at": "2027-01-01T01:10:08+00:00",
+ "generated_at": "2027-01-01T02:10:08+00:00",
  "days": [
   {
    "date": "2027-01-01",
    "sources": 5,
-   "gololeditsa_hours": [
-    3,
-    4
+   "ice_hours": [
+    29
    ],
-   "tmin": -1.1,
+   "gololeditsa_hours": [
+    7,
+    8
+   ],
+   "tmin": -1.2,
    "tmax": 1.7,
    "spread": [
     0.0,
-    3.2
+    3.0
    ],
-   "confidence": "средняя (разброс моделей 3.2)"
+   "confidence": "средняя (разброс моделей 3.0)"
   },
   {
    "date": "2027-01-02",
    "sources": 5,
+   "ice_hours": [
+    5,
+    6,
+    7,
+    8
+   ],
    "tmin": -0.8,
    "tmax": 1.9,
    "spread": [
@@ -52,8 +61,8 @@
   {
    "date": "2027-01-05",
    "sources": 3,
-   "tmin": -0.1,
-   "tmax": 3.3,
+   "tmin": -0.6,
+   "tmax": 3.5,
    "spread": [
     2.2,
     4.1
