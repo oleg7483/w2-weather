@@ -1704,13 +1704,13 @@
  "timezone": "Europe/Kiev",
  "timezone_offset": 7200,
  "current": {
-  "dt": 1798785005,
+  "dt": 1798785901,
   "temp": -0.6,
   "feels_like": -4.8,
-  "dew_point": -2.1,
-  "visibility": 44560,
+  "dew_point": -2.2,
+  "visibility": 45600,
   "wind_speed": 12.0,
-  "wind_deg": 141,
+  "wind_deg": 136,
   "sunrise": 1798781400,
   "sunset": 1798810920,
   "weather": [
@@ -1723,9 +1723,9 @@
   ],
   "sea_level": 1026,
   "grnd_level": 1009,
-  "clouds": 99,
+  "clouds": 98,
   "pressure": 1009,
-  "humidity": 90,
+  "humidity": 89,
   "wind_gust": 26.6
  },
  "hourly": [
