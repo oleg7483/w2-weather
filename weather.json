@@ -18,7 +18,7 @@
   "temp_min": -1.1,
   "temp_max": 1.7,
   "pressure": 1010,
-  "humidity": 96,
+  "humidity": 95,
   "sea_level": 1026,
   "grnd_level": 1010
  },
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 100
  },
- "dt": 1798762501,
+ "dt": 1798763405,
  "sys": {
   "country": "UA",
   "sunrise": 1798781400,
