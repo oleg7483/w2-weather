@@ -19,14 +19,14 @@
   "temp_max": 2.0,
   "pressure": 1000,
   "humidity": 88,
-  "sea_level": 1016,
-  "grnd_level": 1000
+  "sea_level": 998,
+  "grnd_level": 998
  },
- "visibility": 8520,
+ "visibility": 10000,
  "wind": {
-  "speed": 13.3,
-  "deg": 131,
-  "gust": 28.8
+  "speed": 6,
+  "deg": 148,
+  "gust": 11
  },
  "clouds": {
   "all": 100
