@@ -14,7 +14,7 @@
  "base": "stations",
  "main": {
   "temp": -0.1,
-  "feels_like": -4.7,
+  "feels_like": -4.6,
   "temp_min": -0.1,
   "temp_max": 1.9,
   "pressure": 999,
@@ -22,7 +22,7 @@
   "sea_level": 1015,
   "grnd_level": 999
  },
- "visibility": 4760,
+ "visibility": 3960,
  "wind": {
   "speed": 14.5,
   "deg": 132,
@@ -31,7 +31,7 @@
  "clouds": {
   "all": 100
  },
- "dt": 1798882203,
+ "dt": 1798883102,
  "sys": {
   "country": "UA",
   "sunrise": 1798867800,
