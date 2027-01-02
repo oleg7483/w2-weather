@@ -7,7 +7,7 @@
   {
    "id": 511,
    "main": "Rain",
-   "description": "ледяная морось",
+   "description": "ледяной дождь",
    "icon": "13"
   }
  ],
@@ -18,20 +18,20 @@
   "temp_min": -0.1,
   "temp_max": 2.1,
   "pressure": 998,
-  "humidity": 89,
+  "humidity": 90,
   "sea_level": 1015,
   "grnd_level": 998
  },
- "visibility": 3460,
+ "visibility": 3880,
  "wind": {
-  "speed": 13.8,
-  "deg": 129,
+  "speed": 14.1,
+  "deg": 130,
   "gust": 30.2
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798888502,
+ "dt": 1798889403,
  "sys": {
   "country": "UA",
   "sunrise": 1798867800,
