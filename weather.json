@@ -5,33 +5,33 @@
  },
  "weather": [
   {
-   "id": 500,
+   "id": 511,
    "main": "Rain",
-   "description": "небольшой дождь",
-   "icon": "10"
+   "description": "ледяная морось",
+   "icon": "13"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": -0.3,
+  "temp": -0.2,
   "feels_like": -4.8,
   "temp_min": -0.1,
   "temp_max": 1.9,
-  "pressure": 1000,
+  "pressure": 999,
   "humidity": 87,
   "sea_level": 1016,
-  "grnd_level": 1000
+  "grnd_level": 999
  },
- "visibility": 5480,
+ "visibility": 5780,
  "wind": {
   "speed": 14.3,
-  "deg": 129,
+  "deg": 131,
   "gust": 30.6
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798877702,
+ "dt": 1798878605,
  "sys": {
   "country": "UA",
   "sunrise": 1798867800,
