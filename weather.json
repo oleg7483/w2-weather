@@ -13,8 +13,8 @@
  ],
  "base": "stations",
  "main": {
-  "temp": -0.2,
-  "feels_like": -4.7,
+  "temp": -0.3,
+  "feels_like": -4.8,
   "temp_min": -0.1,
   "temp_max": 2.0,
   "pressure": 1000,
@@ -22,16 +22,16 @@
   "sea_level": 1016,
   "grnd_level": 1000
  },
- "visibility": 7840,
+ "visibility": 7160,
  "wind": {
-  "speed": 14.0,
-  "deg": 125,
-  "gust": 30.2
+  "speed": 14.7,
+  "deg": 126,
+  "gust": 30.6
  },
  "clouds": {
   "all": 100
  },
- "dt": 1798870502,
+ "dt": 1798871403,
  "sys": {
   "country": "UA",
   "sunrise": 1798867800,
